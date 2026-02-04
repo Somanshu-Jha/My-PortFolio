@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somanshu Kumar Jha | AI & ML Engineer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">Somanshu<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" aria-label="Toggle Theme">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="badge">Welcome to my portfolio</div>
+                <h1>Hi, I'm <span class="gradient-text">Somanshu Kumar Jha</span></h1>
+                <h2 class="typing-text">I am <span id="typewriter"></span><span class="cursor">|</span></h2>
+                <p>Building practical, production-ready AI systems & exploring the future of Web3.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract stylized geometry or avatar can go here -->
+                <div class="glowing-circle"></div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <div class="about-card glass">
+                    <p>
+                        I am a <strong>B.Tech Computer Science (AI & ML)</strong> student with a strong interest in
+                        building practical,
+                        production-ready AI systems. I specialize in <strong>Python</strong> and <strong>Linux-based
+                            development</strong>.
+                    </p>
+                    <p>
+                        Beyond traditional development, I actively explore <strong>advanced deep learning
+                            concepts</strong>,
+                        <strong>Web3</strong>, and <strong>blockchain technologies</strong>. My passion lies in solving
+                        real-world problems
+                        through continuous learning and hands-on implementation.
+                    </p>
+                    <div class="social-links-large">
+                        <a href="https://github.com/Somanshu-Jha" target="_blank" class="social-icon"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://x.com/Somanshu_Jha" target="_blank" class="social-icon"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="mailto:Somanshujha1@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Tech Stack</h2>
+            <div class="skills-grid">
+                <!-- Data injected via JS or static -->
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag stagger-child" data-desc="Core language for AI & Backends"><i
+                                class="fab fa-python"></i> Python</span>
+                        <span class="tag stagger-child" data-desc="System level programming"><i class="fas fa-code"></i>
+                            C</span>
+                        <span class="tag stagger-child" data-desc="High performance applications"><i
+                                class="fas fa-code"></i> C++</span>
+                        <span class="tag stagger-child" data-desc="Interactive frontend logic"><i class="fab fa-js"></i>
+                            JavaScript</span>
+                        <span class="tag future stagger-child" data-desc="Memory safe systems programming"><i
+                                class="fab fa-rust"></i> Rust (Learning)</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web & Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="tag stagger-child" data-desc="Lightweight Python web framework"><i
+                                class="fas fa-flask"></i> Flask</span>
+                        <span class="tag stagger-child" data-desc="Component-based UI library"><i
+                                class="fab fa-react"></i> React (Basic)</span>
+                        <span class="tag stagger-child" data-desc="Structure and styling of web"><i
+                                class="fab fa-html5"></i> HTML5/CSS3</span>
+                        <span class="tag stagger-child" data-desc="Server-side JavaScript runtime"><i
+                                class="fab fa-node-js"></i> Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Science & ML</h3>
+                    <div class="skill-tags">
+                        <span class="tag stagger-child" data-desc="Deep learning framework"><i class="fas fa-brain"></i>
+                            TensorFlow</span>
+                        <span class="tag stagger-child" data-desc="Data manipulation & analysis"><i
+                                class="fas fa-chart-bar"></i> Pandas</span>
+                        <span class="tag stagger-child" data-desc="Numerical computing library"><i
+                                class="fas fa-square-root-alt"></i> NumPy</span>
+                        <span class="tag stagger-child" data-desc="Data visualization library"><i
+                                class="fas fa-chart-line"></i> Matplotlib</span>
+                        <span class="tag stagger-child" data-desc="Machine learning algorithms"><i
+                                class="fas fa-robot"></i> Scikit-learn</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="tag stagger-child" data-desc="Open source operating system"><i
+                                class="fab fa-linux"></i> Linux</span>
+                        <span class="tag stagger-child" data-desc="Version control system"><i
+                                class="fab fa-git-alt"></i> Git</span>
+                        <span class="tag stagger-child" data-desc="Containerization platform"><i
+                                class="fab fa-docker"></i> Docker</span>
+                        <span class="tag stagger-child" data-desc="Decentralized technologies"><i
+                                class="fas fa-cubes"></i> Web3/Blockchain</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card glass stagger-child">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Smart Crop Advisory System</h3>
+                            <a href="https://github.com/Somanshu-Jha/crop-yield-prediction1" target="_blank"
+                                class="github-link"><i class="fab fa-github"></i></a>
+                        </div>
+                        <p class="project-desc">
+                            An ML-based system designed to predict crop yields and provide advisory services.
+                            Uses advanced data analysis to help farmers make informed decisions.
+                        </p>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>Data Analysis</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Placeholder for future -->
+                <article class="project-card glass coming-soon stagger-child">
+                    <div class="project-content">
+                        <h3>More Projects Coming Soon...</h3>
+                        <p>Currently working on new exciting AI and Web3 initiatives.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container glass">
+                <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+                <a href="mailto:Somanshujha1@gmail.com" class="btn primary large"><i class="fas fa-envelope"></i> Say
+                    Hello</a>
+                <div class="footer-socials">
+                    <a href="https://x.com/Somanshu_Jha" target="_blank">Twitter / X</a>
+                    <a href="https://github.com/Somanshu-Jha" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Somanshu Kumar Jha. Built with <i class="fas fa-heart"></i> & Code.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
